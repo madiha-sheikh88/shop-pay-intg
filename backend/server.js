@@ -24,7 +24,7 @@ app.use(express.json());
 
 app.use(
   cors({
-    origin: "https://shop-payment-integration.vercel.app/",
+    origin: "https://shop-payment-integration.vercel.app",
     credentials: true,
   })
 );
